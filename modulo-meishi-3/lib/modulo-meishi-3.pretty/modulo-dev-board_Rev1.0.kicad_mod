@@ -1,8 +1,8 @@
-(footprint "modulo-dev-board_Rev0.3"
+(footprint "modulo-dev-board_Rev1.0"
   (version 20240108)
   (generator "konnect")
   (layer "F.Cu")
-  (descr "Carrier-side land pattern for the modulo dev board Rev 0.3 (40.64 x 17.78 mm, castellated edge pads), soldered component side up. Origin = dev board top-left corner, same coordinates as the Rev 0.3 user guide. Pads: 1.3 mm under the board + 1.5 mm outside for the iron, 1.6 mm wide, no paste. Includes the SWD cutout under J2 (Edge.Cuts). Keepouts (antenna, TP1, USB-C legs) are drawn on Dwgs.User; the rule areas are placed on the board.")
+  (descr "Carrier-side land pattern for the modulo dev board Rev 1.0 (40.64 x 17.78 mm, castellated edge pads), soldered component side up. Origin = dev board top-left corner, same coordinates as the Rev 1.0 user guide. Pads: 1.3 mm under the board + 1.5 mm outside for the iron, 1.6 mm wide, no paste. Includes the SWD cutout under J2 (Edge.Cuts). Keepouts (antenna, TP1, USB-C legs) are drawn on Dwgs.User; the rule areas are placed on the board.")
   (attr smd)
   (tags "modulo nRF5340 MDBT53-1M castellated module SWD cutout")
   (fp_line (start 14.7 5.9) (end 23.4 5.9) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts"))
@@ -62,5 +62,5 @@
   (fp_poly (pts (xy 0 0) (xy 40.64 0) (xy 40.64 17.78) (xy 0 17.78)) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab"))
   (fp_poly (pts (xy 0 4.08) (xy 1 5.08) (xy 0 6.08)) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab"))
   (fp_text reference "REF**" (at 20.3200 0.4900 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
-  (fp_text value "modulo-dev-board_Rev0.3" (at 20.3200 20.5300 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "modulo-dev-board_Rev1.0" (at 20.3200 20.5300 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
 )

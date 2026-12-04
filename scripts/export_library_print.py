@@ -23,8 +23,8 @@ LAYERS = "F.Cu,F.SilkS,F.Fab,F.CrtYd,Edge.Cuts,Dwgs.User,B.SilkS,B.Fab"
 
 # (footprint name, x mm, y mm, caption) on the A4 page
 PLACEMENT = [
-    ("modulo-dev-board_Rev0.3", 20, 40,
-     "U1 modulo dev board Rev 0.3（外形 40.64 × 17.78 mm、SWD の切り欠き、Dwgs.User に禁止領域）"),
+    ("modulo-dev-board_Rev1.0", 20, 40,
+     "U1 modulo dev board Rev 1.0（外形 40.64 × 17.78 mm、SWD の切り欠き、Dwgs.User に禁止領域）"),
     ("BatteryClip_Keystone_82_Pair_1xAAA", 20, 110,
      "BT1 Keystone 82 × 2 + 単4形（穴 Ø1.9 mm、0 / 7.6 / 35.0 / 42.6 mm）"),
 ]
