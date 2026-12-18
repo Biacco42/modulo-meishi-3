@@ -3626,17 +3626,21 @@ L19.066431 47.268250
 " />
 </g>
 <g style="fill:none; 
+stroke:#000000; stroke-width:0.300000; stroke-opacity:1; 
+stroke-linecap:round; stroke-linejoin:round;">
+<path d="M12.196431 16.898250
+L15.196431 16.898250
+" />
+<path d="M13.696431 15.398250
+L13.696431 18.398250
+" />
+<path d="M12.196431 32.898250
+L15.196431 32.898250
+" />
+</g>
+<g style="fill:none; 
 stroke:#000000; stroke-width:0.150000; stroke-opacity:1; 
 stroke-linecap:round; stroke-linejoin:round;">
-<path d="M12.696431 7.398250
-L14.696431 7.398250
-" />
-<path d="M13.696431 6.398250
-L13.696431 8.398250
-" />
-<path d="M12.696431 42.398250
-L14.696431 42.398250
-" />
 <text x="13.696431" y="49.448250"
 textLength="27.392862" font-size="1.333333" lengthAdjust="spacingAndGlyphs"
 text-anchor="middle" opacity="0" stroke-opacity="0">BatteryClip_Keystone_82_Pair_1xAAA</text>
