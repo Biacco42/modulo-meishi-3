@@ -44,3 +44,7 @@ fp-info-cache
 
 # Local MCP server config (machine-specific path)
 .mcp.json
+
+# Logo artwork sources (not distributed)
+resources/
+*.ai
