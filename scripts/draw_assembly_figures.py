@@ -24,7 +24,7 @@ BATTERY = (7, 27.5, 10.5, 44.5)  # centre x, centre y, diameter, length
 CLIP_HOLES = [6.2, 13.8, 41.2, 48.8]  # y, all at the battery centre x
 SW5_PINS = [(20.9, 1.5), (23, 0.8), (25, 0.8), (27, 0.8), (29.1, 1.5)]  # x, drill; y = 8
 KEYS = [23.00, 42.05, 61.10, 80.15]  # centre x; y = 40
-FEET = [(14, 8), (82, 8), (14, 48), (82, 48)]
+FEET, FOOT_D = [(14, 8), (80, 8), (14, 48), (80, 48)], 10  # centres, largest diameter
 
 GREEN, GREEN2, SILK, GOLD = "#24613f", "#1b4a30", "#ffffff", "#dcb04f"
 INK, MUTED, LINE = "#1f2937", "#6b7280", "#9ca3af"
@@ -274,12 +274,12 @@ def back():
 
     def pad(x, y, r, d, color=None):
         if color:
-            f.circle(m(x), y, r + 0.95, "#fff")
-            f.circle(m(x), y, r + 0.65, color)
-        f.circle(m(x), y, r, GOLD)
-        f.circle(m(x), y, d / 2, "#fff")
+            f.circle(m(x), y, r + 0.5, "#fff")
+            f.circle(m(x), y, r + 0.32, color)
+        f.circle(m(x), y, r - 0.3, GOLD)
+        f.circle(m(x), y, d / 2 - 0.15, "#fff")
 
-    f.rect(m(31.0, 0) , 5.8, 12, 4.4, 2.2, C2, "#fff", 3)
+    f.rect(m(30.55), 6.05, 11.1, 3.9, 1.95, C2, "#fff", 3)
     for x, d in SW5_PINS:
         pad(x, 8, 1.05 if d > 1 else 0.8, d)
     for y in CLIP_HOLES:
@@ -290,15 +290,15 @@ def back():
         pad(cx + 2.54, 34.92, 1.1, 1.5, C4)
         pad(cx - 3.81, 37.46, 1.1, 1.5, C4)
     for x, y in FEET:
-        f.circle(m(x), y, 4, "#ffffff", "#ffffff", 3, 'fill-opacity="0.16" stroke-dasharray="8 6"')
-        f.text(m(x), y + 0.6, "ゴム足", 15, SILK, "middle", 600)
+        f.circle(m(x), y, FOOT_D / 2, "#ffffff", "#ffffff", 3, 'fill-opacity="0.16" stroke-dasharray="8 6"')
+        f.text(m(x), y + 0.6, "ゴム足", 17, SILK, "middle", 600)
     f.text(45.5, 24, "裏から見た図", 24, SILK, "middle", 600)
     f.text(45.5, 27.6, "（色の付いた 17 か所をはんだ付けする）", 18, SILK, "middle")
     f.leader((m(25), -3.5), (m(25), 5.7), C2)
     f.badge(m(25) - 12.6, -5.3, "2", C2)
     f.text(m(25) - 10, -4.5, "電源スイッチ 5 か所", 20, INK, weight=600)
     y = 60.5
-    f.leader((m(7), 51.4), (m(7), y - 1.7), C3)
+    f.leader((m(7), 50.7), (m(7), y - 1.7), C3)
     f.badge(m(7), y, "3", C3)
     f.text(m(7) - 2.7, y + 0.8, "電池クリップ 4 か所", 20, INK, "end", 600)
     f.badge(6.5, y, "4", C4)
