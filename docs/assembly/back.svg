@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 800" width="1030" height="800" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" role="img">
+<title>裏から見た、はんだ付けする場所とゴム足の位置</title>
+<rect width="100%" height="100%" rx="12" fill="#fff"/>
+<rect x="60" y="120" width="910.00" height="550.00" rx="30.00" fill="#24613f" stroke="none" stroke-width="1.5" />
+<circle cx="940" cy="150" r="11.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="90" cy="150" r="11.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="940" cy="640" r="11.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="90" cy="640" r="11.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<rect x="302.4" y="179.0" width="107.00" height="35.00" rx="10.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<text x="356.0" y="244.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">3V3 DIO CLK GND</text>
+<rect x="660.0" y="178.0" width="120.00" height="44.00" rx="22.00" fill="#1d4ed8" stroke="#fff" stroke-width="3" />
+<circle cx="761.0" cy="200" r="10.50" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="761.0" cy="200" r="7.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="740" cy="200" r="8.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="740" cy="200" r="4.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="720" cy="200" r="8.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="720" cy="200" r="4.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="700" cy="200" r="8.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="700" cy="200" r="4.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="679.0" cy="200" r="10.50" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="679.0" cy="200" r="7.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="182.0" r="24.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="182.0" r="21.50" fill="#a21caf" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="182.0" r="15.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="182.0" r="9.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="258.0" r="24.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="258.0" r="21.50" fill="#a21caf" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="258.0" r="15.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="258.0" r="9.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="532.0" r="24.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="532.0" r="21.50" fill="#a21caf" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="532.0" r="15.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="532.0" r="9.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="608.0" r="24.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="608.0" r="21.50" fill="#a21caf" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="608.0" r="15.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="900" cy="608.0" r="9.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="740.0" cy="520" r="20.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="790.8" cy="520" r="8.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="689.2" cy="520" r="8.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="714.6" cy="469.2" r="20.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="714.6" cy="469.2" r="17.50" fill="#0f766e" stroke="none" stroke-width="1.5" />
+<circle cx="714.6" cy="469.2" r="11.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="714.6" cy="469.2" r="7.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="778.1" cy="494.6" r="20.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="778.1" cy="494.6" r="17.50" fill="#0f766e" stroke="none" stroke-width="1.5" />
+<circle cx="778.1" cy="494.6" r="11.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="778.1" cy="494.6" r="7.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="549.5" cy="520" r="20.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="600.3" cy="520" r="8.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="498.7" cy="520" r="8.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="524.1" cy="469.2" r="20.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="524.1" cy="469.2" r="17.50" fill="#0f766e" stroke="none" stroke-width="1.5" />
+<circle cx="524.1" cy="469.2" r="11.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="524.1" cy="469.2" r="7.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="587.6" cy="494.6" r="20.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="587.6" cy="494.6" r="17.50" fill="#0f766e" stroke="none" stroke-width="1.5" />
+<circle cx="587.6" cy="494.6" r="11.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="587.6" cy="494.6" r="7.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="359.0" cy="520" r="20.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="409.8" cy="520" r="8.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="308.2" cy="520" r="8.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="333.6" cy="469.2" r="20.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="333.6" cy="469.2" r="17.50" fill="#0f766e" stroke="none" stroke-width="1.5" />
+<circle cx="333.6" cy="469.2" r="11.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="333.6" cy="469.2" r="7.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="397.1" cy="494.6" r="20.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="397.1" cy="494.6" r="17.50" fill="#0f766e" stroke="none" stroke-width="1.5" />
+<circle cx="397.1" cy="494.6" r="11.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="397.1" cy="494.6" r="7.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="168.5" cy="520" r="20.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="219.3" cy="520" r="8.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="117.7" cy="520" r="8.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="143.1" cy="469.2" r="20.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="143.1" cy="469.2" r="17.50" fill="#0f766e" stroke="none" stroke-width="1.5" />
+<circle cx="143.1" cy="469.2" r="11.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="143.1" cy="469.2" r="7.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="206.6" cy="494.6" r="20.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="206.6" cy="494.6" r="17.50" fill="#0f766e" stroke="none" stroke-width="1.5" />
+<circle cx="206.6" cy="494.6" r="11.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<circle cx="206.6" cy="494.6" r="7.50" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="830" cy="200" r="40.00" fill="#ffffff" stroke="#ffffff" stroke-width="3" fill-opacity="0.16" stroke-dasharray="8 6"/>
+<text x="830" y="206.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600">ゴム足</text>
+<circle cx="150" cy="200" r="40.00" fill="#ffffff" stroke="#ffffff" stroke-width="3" fill-opacity="0.16" stroke-dasharray="8 6"/>
+<text x="150" y="206.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600">ゴム足</text>
+<circle cx="830" cy="600" r="40.00" fill="#ffffff" stroke="#ffffff" stroke-width="3" fill-opacity="0.16" stroke-dasharray="8 6"/>
+<text x="830" y="606.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600">ゴム足</text>
+<circle cx="150" cy="600" r="40.00" fill="#ffffff" stroke="#ffffff" stroke-width="3" fill-opacity="0.16" stroke-dasharray="8 6"/>
+<text x="150" y="606.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600">ゴム足</text>
+<text x="515.0" y="360" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="600">裏から見た図</text>
+<text x="515.0" y="396.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="400">（色の付いた 17 か所をはんだ付けする）</text>
+<polyline points="720,85.0 720,177.0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="720,85.0 720,177.0" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="594.0" cy="67.0" r="17.50" fill="#1d4ed8" stroke="#fff" stroke-width="2.5" />
+<text x="594.0" y="74.8" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="620" y="75.0" font-size="20" fill="#1f2937" text-anchor="start" font-weight="600">電源スイッチ 5 か所</text>
+<polyline points="900,634.0 900,708.0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="900,634.0 900,708.0" fill="none" stroke="#a21caf" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="900" cy="725.0" r="17.50" fill="#a21caf" stroke="#fff" stroke-width="2.5" />
+<text x="900" y="732.8" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="873.0" y="733.0" font-size="20" fill="#1f2937" text-anchor="end" font-weight="600">電池クリップ 4 か所</text>
+<circle cx="125.0" cy="725.0" r="17.50" fill="#0f766e" stroke="#fff" stroke-width="2.5" />
+<text x="125.0" y="732.8" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="152.0" y="733.0" font-size="20" fill="#1f2937" text-anchor="start" font-weight="600">キースイッチ 2 か所 × 4</text>
+<text x="515.0" y="772.0" font-size="18" fill="#6b7280" text-anchor="middle" font-weight="400">白い穴は位置決めと固定用なので、はんだ付けしない</text>
+</svg>
