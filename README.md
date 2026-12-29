@@ -4,7 +4,7 @@
 
 ![meishi 3 の完成図](docs/assembly/overview.svg)
 
-**[組み立てガイドを読む](docs/assembly.md)**
+**[組み立てガイドを読む](docs/assembly.md)** ／ **[販売ページ（BOOTH）](https://biacco42.booth.pm/items/9564043)**
 
 - 名刺と同じ 91 × 55 mm。ケースなしで、基板 1 枚のまま使えます
 - Bluetooth LE と USB Type-C に対応（nRF5340、[ZMK](https://zmk.dev/)）
