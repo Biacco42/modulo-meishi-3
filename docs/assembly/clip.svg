@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" role="img">
+<title>電池クリップの向き</title>
+<rect width="100%" height="100%" rx="12" fill="#fff"/>
+<rect x="130" y="260" width="640.00" height="32.00" rx="0.00" fill="#24613f" stroke="#1b4a30" stroke-width="1.5" />
+<rect x="235.0" y="173.0" width="14.00" height="38.00" rx="3.00" fill="#d1d5db" stroke="#6b7280" stroke-width="1.5" />
+<rect x="246.0" y="139.0" width="419.00" height="106.00" rx="8.00" fill="#475569" stroke="#1e293b" stroke-width="1.5" />
+<rect x="246.0" y="139.0" width="95.00" height="106.00" rx="8.00" fill="#d97706" stroke="#1e293b" stroke-width="1.5" />
+<text x="386.0" y="205.0" font-size="32" fill="#fff" text-anchor="middle" font-weight="700">＋</text>
+<text x="524.0" y="205.0" font-size="32" fill="#fff" text-anchor="middle" font-weight="700">−</text>
+<text x="454.0" y="200.0" font-size="20" fill="#fff" text-anchor="middle" font-weight="600">単4形</text>
+<rect x="220.0" y="254.0" width="100.00" height="6.00" rx="0.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+<rect x="220.0" y="129.0" width="6.00" height="131.00" rx="2.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+<polygon points="226.0,176.0 235.0,185.0 235.0,199.0 226.0,208.0" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="260.0" y="144.0" width="56.00" height="110.00" rx="8.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" fill-opacity="0.55"/>
+<rect x="232.5" y="260.0" width="9.00" height="50.00" rx="3.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+<rect x="308.5" y="260.0" width="9.00" height="50.00" rx="3.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+<rect x="580.0" y="254.0" width="100.00" height="6.00" rx="0.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+<rect x="674.0" y="129.0" width="6.00" height="131.00" rx="2.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+<polygon points="674.0,176.0 665.0,185.0 665.0,199.0 674.0,208.0" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="584.0" y="144.0" width="56.00" height="110.00" rx="8.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" fill-opacity="0.55"/>
+<rect x="658.5" y="260.0" width="9.00" height="50.00" rx="3.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+<rect x="582.5" y="260.0" width="9.00" height="50.00" rx="3.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+<text x="15.0" y="38.0" font-size="19" fill="#6b7280" text-anchor="start" font-weight="600">横から見た図</text>
+<text x="453.0" y="68.0" font-size="22" fill="#a21caf" text-anchor="middle" font-weight="700">突起の付いた板は外側。突起は電池に向ける</text>
+<polyline points="255.0,78.0 228.77,117.35" fill="none" stroke="#a21caf" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="223.0,126.0 233.99,119.06 225.17,113.18" fill="#a21caf" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="645.0,78.0 671.23,117.35" fill="none" stroke="#a21caf" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="677.0,126.0 674.83,113.18 666.01,119.06" fill="#a21caf" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="15.0" y="212.0" font-size="18" fill="#1f2937" text-anchor="start" font-weight="600">基板の上側</text>
+<text x="15.0" y="238.0" font-size="15" fill="#6b7280" text-anchor="start" font-weight="400">（電源スイッチの側）</text>
+<text x="735.0" y="212.0" font-size="18" fill="#1f2937" text-anchor="start" font-weight="600">基板の下側</text>
+<text x="453.0" y="346.0" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="400">足は表から差し込み、裏ではんだ付けする</text>
+<rect x="30" y="380" width="820.00" height="165.00" rx="10.00" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" />
+<text x="52.0" y="442.0" font-size="46" fill="#dc2626" text-anchor="start" font-weight="700">✕</text>
+<g transform="translate(150 394.0) scale(0.62)">
+<rect x="0" y="140" width="250.00" height="32.00" rx="0.00" fill="#24613f" stroke="#1b4a30" stroke-width="1.5" />
+<rect x="90" y="134.0" width="100.00" height="6.00" rx="0.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+<rect x="184.0" y="9.0" width="6.00" height="131.00" rx="2.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+<polygon points="184.0,56.0 175.0,65.0 175.0,79.0 184.0,88.0" fill="#94a3b8" stroke="#475569" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="94.0" y="24.0" width="56.00" height="110.00" rx="8.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" fill-opacity="0.55"/>
+<rect x="168.5" y="140.0" width="9.00" height="50.00" rx="3.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+<rect x="92.5" y="140.0" width="9.00" height="50.00" rx="3.00" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+</g>
+<text x="150" y="532.0" font-size="14" fill="#6b7280" text-anchor="start" font-weight="400">← 基板の端</text>
+<text x="350" y="452.0" font-size="19" fill="#1f2937" text-anchor="start" font-weight="400">逆向き（板が内側、腕が外側）に付けると、電池が</text>
+<text x="350" y="482.0" font-size="19" fill="#1f2937" text-anchor="start" font-weight="400">入らない。はんだ付けの前に向きを確かめる</text>
+</svg>

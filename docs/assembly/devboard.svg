@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 600" width="770" height="600" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" role="img">
+<title>開発基板の合わせ方と、はんだの付け方</title>
+<rect width="100%" height="100%" rx="12" fill="#fff"/>
+<clipPath id="c"><rect x="30" y="92.0" width="670" height="254.0"/></clipPath><g clip-path="url(#c)">
+<rect x="-240" y="100" width="910.00" height="550.00" rx="30.00" fill="#24613f" stroke="none" stroke-width="1.5" />
+<circle cx="-210" cy="130" r="11.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="640" cy="130" r="11.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="-210" cy="620" r="11.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<circle cx="640" cy="620" r="11.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<rect x="320.6" y="159.0" width="107.00" height="35.00" rx="10.00" fill="#fff" stroke="none" stroke-width="1.5" />
+<rect x="168.6" y="142.8" width="28.00" height="16.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="168.6" y="168.2" width="28.00" height="16.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="168.6" y="193.6" width="28.00" height="16.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="168.6" y="219.0" width="28.00" height="16.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="168.6" y="244.4" width="28.00" height="16.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="577.0" y="117.4" width="28.00" height="16.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="577.0" y="142.8" width="28.00" height="16.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="577.0" y="168.2" width="28.00" height="16.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="577.0" y="193.6" width="28.00" height="16.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="577.0" y="219.0" width="28.00" height="16.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="577.0" y="244.4" width="28.00" height="16.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="201.0" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="226.4" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="251.8" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="277.2" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="302.6" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="328.0" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="353.4" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="378.8" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="404.2" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="429.6" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="455.0" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="480.4" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="505.8" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="531.2" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="556.6" y="264.8" width="16.00" height="28.00" rx="0.00" fill="#dcb04f" stroke="none" stroke-width="1.5" />
+<rect x="183.6" y="100" width="406.40" height="177.80" rx="3.00" fill="#1f2430" stroke="#0b0e14" stroke-width="1.5" />
+<rect x="192.6" y="107.0" width="262.00" height="92.00" rx="4.00" fill="#c9ced6" stroke="#8b93a1" stroke-width="1.5" />
+<rect x="192.6" y="107.0" width="262.00" height="30.00" rx="4.00" fill="#5b6472" stroke="none" stroke-width="1.5" />
+<rect x="472.1" y="100" width="90.00" height="70.00" rx="8.00" fill="#d5d9df" stroke="#8b93a1" stroke-width="1.5" />
+<circle cx="183.6" cy="150.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="183.6" cy="176.2" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="183.6" cy="201.6" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="183.6" cy="227.0" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="183.6" cy="252.4" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="590.0" cy="125.4" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="590.0" cy="150.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="590.0" cy="176.2" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="590.0" cy="201.6" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="590.0" cy="227.0" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="590.0" cy="252.4" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="209.0" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="234.4" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="259.8" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="285.2" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="310.6" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="336.0" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="361.4" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="386.8" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="412.2" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="437.6" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="463.0" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="488.4" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="513.8" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="539.2" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+<circle cx="564.6" cy="277.8" r="5.00" fill="#fff" stroke="#dcb04f" stroke-width="5" />
+</g>
+<polyline points="50,100 705.0,100" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<text x="50" y="74.0" font-size="21" fill="#c2410c" text-anchor="start" font-weight="700">上辺どうしをぴったり揃える</text>
+<polyline points="170,80.0 170.0,87.6" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="170,98.0 175.3,86.13 164.7,86.13" fill="#c2410c" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="335.0" y="180.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="400">無線モジュール</text>
+<text x="324.0" y="129.0" font-size="15" fill="#fff" text-anchor="middle" font-weight="400">アンテナ（金属を近づけない）</text>
+<text x="517.0" y="145.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="600">USB-C</text>
+<text x="387.0" y="242.0" font-size="20" fill="#fff" text-anchor="middle" font-weight="600">部品の面を上に</text>
+<circle cx="183.6" cy="150.8" r="17.50" fill="none" stroke="#c2410c" stroke-width="5" />
+<circle cx="106.0" cy="150.8" r="17.50" fill="#c2410c" stroke="#fff" stroke-width="2.5" />
+<text x="106.0" y="158.6" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<polyline points="124.0,150.8 163.6,150.8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="590.0" cy="252.4" r="17.50" fill="none" stroke="#c2410c" stroke-width="5" />
+<circle cx="666.0" cy="252.4" r="17.50" fill="#c2410c" stroke="#fff" stroke-width="2.5" />
+<text x="666.0" y="260.2" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<polyline points="648.0,252.4 610.0,252.4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="30" y="382.0" font-size="20" fill="#1f2937" text-anchor="start" font-weight="600">A と B を先に 1 か所ずつはんだ付けして、位置を確かめてから残りを付ける</text>
+<text x="30" y="454.0" font-size="19" fill="#6b7280" text-anchor="start" font-weight="600">パッドの断面</text>
+<rect x="190" y="530" width="340.00" height="40.00" rx="0.00" fill="#24613f" stroke="#1b4a30" stroke-width="1.5" />
+<rect x="190" y="482.0" width="170.00" height="40.00" rx="0.00" fill="#1f2430" stroke="#0b0e14" stroke-width="1.5" />
+<rect x="308.0" y="523.5" width="112.00" height="6.50" rx="0.00" fill="#dcb04f" stroke="#a67c1e" stroke-width="1" />
+<rect x="353.0" y="482.0" width="7.00" height="40.00" rx="0.00" fill="#dcb04f" stroke="#a67c1e" stroke-width="1" />
+<polygon points="360,486.0 367.0,502.0 384.0,516.0 416.0,523.5 360,523.5" fill="#b8c0cc" stroke="#6b7280" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="270" y="509.0" font-size="17" fill="#fff" text-anchor="middle" font-weight="400">開発基板</text>
+<text x="340" y="557.0" font-size="17" fill="#fff" text-anchor="middle" font-weight="400">meishi 3</text>
+<polygon points="392.0,516.0 466.0,442.0 484.0,456.0 406.0,521.0" fill="#9ca3af" stroke="#4b5563" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="496.0" y="456.0" font-size="19" fill="#1f2937" text-anchor="start" font-weight="400">はみ出したパッドと側面の</text>
+<text x="496.0" y="484.0" font-size="19" fill="#1f2937" text-anchor="start" font-weight="400">くぼみを一緒に温めて、</text>
+<text x="496.0" y="512.0" font-size="19" fill="#1f2937" text-anchor="start" font-weight="400">はんだを流す</text>
+</svg>
